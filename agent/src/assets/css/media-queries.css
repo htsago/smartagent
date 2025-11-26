@@ -1,0 +1,428 @@
+@media (max-width: 1024px) {
+  .chatbot-body {
+    margin-left: 280px;
+    margin-right: 240px;
+  }
+  .guards-sidebar {
+    width: 280px;
+  }
+  .model-sidebar {
+    width: 240px;
+  }
+  .chat-messages-container, .chat-messages-wrapper {
+    width: 600px;
+  }
+  .think-toggle summary {
+    font-size: 0.85rem;
+    padding: 5px 10px;
+  }
+  .think-toggle .toggle-arrow {
+    width: 14px;
+    height: 14px;
+  }
+  .think-content {
+    font-size: 0.8rem;
+    padding: 10px;
+  }
+}
+
+@media (max-width: 768px) {
+  .chatbot-header {
+    height: 56px;
+    padding: 0 16px;
+  }
+  .chatbot-title {
+    font-size: 1.4rem;
+  }
+  .header-actions {
+    gap: 8px;
+  }
+  .clear-chat-btn, .toggle-sidebar-btn {
+    width: 32px;
+    height: 32px;
+  }
+  .clear-chat-btn svg, .toggle-sidebar-btn svg {
+    width: 16px;
+    height: 16px;
+  }
+  .chatbot-body {
+    margin-top: 56px;
+    margin-bottom: 72px;
+    margin-left: 0;
+    margin-right: 0;
+  }
+  .chat-messages-container, .chat-messages-wrapper {
+    width: 100%;
+    border-radius: 0;
+    border: none;
+    box-shadow: none;
+  }
+  .chat-message {
+    max-width: 90%;
+  }
+  .message-content {
+    padding: 10px 14px;
+    font-size: 0.95rem;
+  }
+  .message-meta {
+    font-size: 0.75rem;
+  }
+  .guards-sidebar {
+    width: 260px;
+    top: 56px;
+    height: calc(100vh - 128px);
+    z-index: 1001;
+  }
+  .model-sidebar {
+    width: 220px;
+    top: 56px;
+    height: calc(100vh - 128px);
+    z-index: 1001;
+  }
+  .guards-sidebar-header, .model-sidebar-header {
+    padding: 16px;
+  }
+  .guards-sidebar-title, .model-sidebar-title {
+    font-size: 1rem;
+  }
+  .guard-search {
+    padding: 6px 10px;
+    font-size: 0.85rem;
+  }
+  .guard-list {
+    padding: 12px;
+    gap: 8px;
+  }
+  .guard-card {
+    padding: 12px;
+  }
+  .guard-icon {
+    width: 40px;
+    height: 40px;
+  }
+  .guard-icon svg {
+    width: 18px;
+    height: 18px;
+  }
+  .guard-name {
+    font-size: 0.9rem;
+  }
+  .guard-description {
+    font-size: 0.8rem;
+  }
+  .guard-checkbox {
+    width: 20px;
+    height: 20px;
+  }
+  .guard-checkbox svg {
+    width: 12px;
+    height: 12px;
+  }
+  .model-card {
+    padding: 10px 12px;
+    font-size: 0.85rem;
+  }
+  .model-icon {
+    width: 28px;
+    height: 28px;
+  }
+  .suggestion-btn {
+    padding: 10px 12px;
+    font-size: 0.9rem;
+  }
+  .suggestions-title {
+    font-size: 0.9rem;
+  }
+  .refresh-suggestions-btn {
+    width: 28px;
+    height: 28px;
+  }
+  .refresh-suggestions-btn svg {
+    width: 14px;
+    height: 14px;
+  }
+  .chatbot-footer {
+    height: 72px;
+    padding: 12px 16px;
+  }
+  .send-btn {
+    width: 40px;
+    height: 40px;
+  }
+  .send-btn svg {
+    width: 18px;
+    height: 18px;
+  }
+  .back-to-menu {
+    gap: 8px;
+  }
+  .back-to-menu button, .regenerate-btn {
+    padding: 8px 16px;
+    font-size: 0.9rem;
+  }
+  .regenerate-btn svg {
+    width: 14px;
+    height: 14px;
+  }
+  .think-toggle {
+    padding: 6px;
+  }
+  .think-toggle summary {
+    font-size: 0.8rem;
+    padding: 4px 8px;
+  }
+  .think-toggle .toggle-arrow {
+    width: 12px;
+    height: 12px;
+  }
+  .think-content {
+    font-size: 0.75rem;
+    padding: 8px;
+  }
+}
+
+@media (max-width: 480px) {
+  .chatbot-header {
+    height: 52px;
+    padding: 0 12px;
+  }
+  .chatbot-title {
+    font-size: 1.2rem;
+  }
+  .clear-chat-btn, .toggle-sidebar-btn {
+    width: 30px;
+    height: 30px;
+  }
+  .clear-chat-btn svg, .toggle-sidebar-btn svg {
+    width: 14px;
+    height: 14px;
+  }
+  .chatbot-body {
+    margin-top: 52px;
+    margin-bottom: 64px;
+  }
+  .chat-message {
+    max-width: 95%;
+  }
+  .message-content {
+    padding: 8px 12px;
+    font-size: 0.9rem;
+  }
+  .message-meta {
+    font-size: 0.7rem;
+  }
+  .guards-sidebar {
+    width: 240px;
+    top: 52px;
+    height: calc(100vh - 116px);
+  }
+  .model-sidebar {
+    width: 200px;
+    top: 52px;
+    height: calc(100vh - 116px);
+  }
+  .guards-sidebar-header, .model-sidebar-header {
+    padding: 12px;
+  }
+  .guards-sidebar-title, .model-sidebar-title {
+    font-size: 0.9rem;
+  }
+  .guard-card {
+    padding: 10px;
+  }
+  .guard-icon {
+    width: 36px;
+    height: 36px;
+  }
+  .guard-icon svg {
+    width: 16px;
+    height: 16px;
+  }
+  .guard-name {
+    font-size: 0.85rem;
+  }
+  .guard-description {
+    font-size: 0.75rem;
+  }
+  .guard-checkbox {
+    width: 18px;
+    height: 18px;
+  }
+  .guard-checkbox svg {
+    width: 10px;
+    height: 10px;
+  }
+  .model-card {
+    padding: 8px 10px;
+    font-size: 0.8rem;
+  }
+  .model-icon {
+    width: 24px;
+    height: 24px;
+  }
+  .suggestion-btn {
+    padding: 8px 10px;
+    font-size: 0.85rem;
+  }
+  .suggestion-btn svg {
+    width: 14px;
+    height: 14px;
+  }
+  .suggestions-title {
+    font-size: 0.85rem;
+  }
+  .refresh-suggestions-btn {
+    width: 26px;
+    height: 26px;
+  }
+  .refresh-suggestions-btn svg {
+    width: 12px;
+    height: 12px;
+  }
+  .chatbot-footer {
+    height: 64px;
+    padding: 10px 12px;
+  }
+  .chatbot-footer input {
+    padding: 8px 12px;
+    font-size: 0.9rem;
+  }
+  .send-btn {
+    width: 36px;
+    height: 36px;
+  }
+  .send-btn svg {
+    width: 16px;
+    height: 16px;
+  }
+  .btn-spinner {
+    width: 14px;
+    height: 14px;
+  }
+  .back-to-menu {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .back-to-menu button, .regenerate-btn {
+    padding: 8px 12px;
+    font-size: 0.85rem;
+  }
+  .regenerate-btn svg {
+    width: 12px;
+    height: 12px;
+  }
+  .think-toggle {
+    padding: 5px;
+  }
+  .think-toggle summary {
+    font-size: 0.75rem;
+    padding: 3px 6px;
+  }
+  .think-toggle .toggle-arrow {
+    width: 10px;
+    height: 10px;
+  }
+  .think-content {
+    font-size: 0.7rem;
+    padding: 6px;
+  }
+}
+
+@media (max-width: 320px) {
+  .chatbot-title {
+    font-size: 1.1rem;
+  }
+  .chatbot-body {
+    margin-left: 0;
+    margin-right: 0;
+  }
+  .chat-message {
+    font-size: 0.85rem;
+  }
+  .message-content {
+    padding: 6px 10px;
+  }
+  .message-meta {
+    font-size: 0.65rem;
+  }
+  .guards-sidebar {
+    width: 200px;
+  }
+  .model-sidebar {
+    width: 180px;
+  }
+  .guards-sidebar-header, .model-sidebar-header {
+    padding: 10px;
+  }
+  .guards-sidebar-title, .model-sidebar-title {
+    font-size: 0.85rem;
+  }
+  .guard-card {
+    padding: 8px;
+    flex-direction: column;
+    text-align: center;
+    gap: 8px;
+  }
+  .guard-info {
+    order: 2;
+  }
+  .guard-checkbox {
+    order: 3;
+    align-self: center;
+    width: 16px;
+    height: 16px;
+  }
+  .guard-checkbox svg {
+    width: 8px;
+    height: 8px;
+  }
+  .model-card {
+    font-size: 0.75rem;
+    padding: 6px 8px;
+  }
+  .model-icon {
+    width: 20px;
+    height: 20px;
+  }
+  .suggestion-btn {
+    padding: 6px 8px;
+    font-size: 0.8rem;
+  }
+  .suggestions-title {
+    font-size: 0.8rem;
+  }
+  .refresh-suggestions-btn {
+    width: 24px;
+    height: 24px;
+  }
+  .refresh-suggestions-btn svg {
+    width: 10px;
+    height: 10px;
+  }
+  .chatbot-footer input {
+    font-size: 0.85rem;
+  }
+  .back-to-menu button, .regenerate-btn {
+    padding: 6px 10px;
+    font-size: 0.8rem;
+  }
+  .regenerate-btn svg {
+    width: 10px;
+    height: 10px;
+  }
+  .think-toggle {
+    padding: 4px;
+  }
+  .think-toggle summary {
+    font-size: 0.7rem;
+    padding: 2px 5px;
+  }
+  .think-toggle .toggle-arrow {
+    width: 8px;
+    height: 8px;
+  }
+  .think-content {
+    font-size: 0.65rem;
+    padding: 5px;
+  }
+}

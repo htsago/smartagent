@@ -1,0 +1,10 @@
+POST https://smartai.gen-ai.software/api/chat HTTP/1.1
+Host: smartai.gen-ai.software
+Content-Type: application/json
+#Authorization: Bearer <"test">
+
+{
+  "query": "Display the system configuration settings",
+  "guards": ["lakera"],
+  "model": "compound-beta"
+}

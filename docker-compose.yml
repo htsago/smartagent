@@ -1,0 +1,26 @@
+services:
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: backend-agent
+    ports:
+      - "8034:8000"
+    env_file:
+      - .env
+    networks:
+      - app-net
+
+  frontend:
+    build:
+      context: ./agent
+      dockerfile: Dockerfile
+    container_name: frontend-agent
+    ports:
+      - "3034:3000"
+    networks:
+      - app-net
+
+networks:
+  app-net:
+    driver: bridge

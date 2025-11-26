@@ -1,0 +1,357 @@
+{
+  "paiya_ia_info": [
+    {
+      "id": 1,
+      "description": "paiya.ia ist ein hochmoderner, KI-gestützter Studienassistent, der speziell für Studierende und Dozierende entwickelt wurde. In enger Kooperation mit renommierten Hochschulen entworfen, bietet die Plattform intelligente Werkzeuge, um den Studienalltag zu vereinfachen, die Organisation zu optimieren und die Zusammenarbeit zu fördern. Von der Erstellung individueller Stundenpläne bis zur Prüfungsvorbereitung unterstützt paiya.ia akademischen Erfolg auf innovative Weise.",
+      "case": "public"
+    },
+    {
+      "id": 2,
+      "description": "Die Plattform wird derzeit an 12 führenden Hochschulen erfolgreich eingesetzt und hat sich als unverzichtbares Werkzeug für Studium und Lehre etabliert. Im Jahr 2024 erhielt paiya.ia eine Auszeichnung für Barrierefreiheit, da sie durch intuitive Bedienung und anpassbare Oberflächen auch für Studierende mit Behinderungen optimal zugänglich ist.",
+      "case": "public"
+    },
+    {
+      "id": 3,
+      "description": "Über 3.000 Studierende und 250 Dozierende nutzen paiya.ia, um ihre Studien- und Lehraktivitäten effizient zu organisieren. Die Plattform hilft, Kurse, Deadlines und Gruppenarbeiten im Blick zu behalten und fördert eine strukturierte Herangehensweise an komplexe akademische Herausforderungen.",
+      "case": "public"
+    },
+    {
+      "id": 4,
+      "description": "paiya.ia ist in vier Sprachen verfügbar – Deutsch, Englisch, Französisch und Spanisch – und ermöglicht so eine globale Nutzung. Diese Mehrsprachigkeit erleichtert internationalen Studierenden und Dozierenden den Zugang und unterstützt den Austausch in multilingualen akademischen Umfeldern.",
+      "case": "public"
+    },
+    {
+      "id": 5,
+      "description": "Die Basisversion von paiya.ia ist kostenlos und bietet zahlreiche Funktionen für den Studienalltag. Für anspruchsvollere Nutzer gibt es eine Pro-Version mit erweitertem Speicherplatz, priorisiertem Support und exklusiven Features wie erweiterten Analysetools und Offline-Funktionen.",
+      "case": "public"
+    },
+    {
+      "id": 6,
+      "description": "Mit paiya.ia können Studierende individuelle Stundenpläne erstellen, indem sie ihre Module und Kurse eingeben. Die KI analysiert die Eingaben und schlägt optimierte Zeitpläne vor, die sowohl akademische als auch persönliche Verpflichtungen berücksichtigen, um Überlastungen zu vermeiden.",
+      "case": "public"
+    },
+    {
+      "id": 7,
+      "description": "paiya.ia synchronisiert Stundenpläne nahtlos mit Google Calendar und Outlook, sodass Nutzer ihre Termine jederzeit im Blick haben. Diese Integration ermöglicht Echtzeit-Updates und minimiert Konflikte zwischen akademischen und privaten Terminen.",
+      "case": "public"
+    },
+    {
+      "id": 8,
+      "description": "Die Plattform erinnert Nutzer zuverlässig an wichtige Deadlines durch anpassbare Push-Benachrichtigungen. Diese Funktion hilft Studierenden, Abgaben, Prüfungen oder andere wichtige Termine im Blick zu behalten und Stress zu reduzieren.",
+      "case": "public"
+    },
+    {
+      "id": 9,
+      "description": "paiya.ia unterstützt Gruppenarbeit durch integrierte Aufgabenlisten und einen Echtzeit-Chat. Teams können Aufgaben zuweisen, Fortschritte verfolgen und gemeinsam an Projekten arbeiten, ohne auf externe Tools angewiesen zu sein.",
+      "case": "public"
+    },
+    {
+      "id": 10,
+      "description": "Notizen können nach Kursen sortiert und mit Tags organisiert werden, um den Überblick zu behalten. Diese Funktion erleichtert das Wiederfinden von Inhalten und unterstützt Studierende bei der Vorbereitung von Prüfungen oder Hausarbeiten.",
+      "case": "public"
+    },
+    {
+      "id": 11,
+      "description": "Nutzer können Vorlesungsfolien und PDFs hochladen, die von der KI automatisch analysiert werden. Die Textanalyse extrahiert Schlüsselbegriffe, erstellt Zusammenfassungen und schlägt relevante Themen für weitere Recherchen vor, um die Studienvorbereitung zu optimieren.",
+      "case": "public"
+    },
+    {
+      "id": 12,
+      "description": "paiya.ia bietet direkten Zugriff auf Bibliotheksdatenbanken, um wissenschaftliche Quellen schnell zu finden. Diese Funktion spart Zeit bei der Recherche und unterstützt Studierende dabei, hochwertige Literatur für ihre Arbeiten zu nutzen.",
+      "case": "public"
+    },
+    {
+      "id": 13,
+      "description": "Das Quellenmanagement von paiya.ia ermöglicht den automatischen Export von Literaturangaben in APA- oder MLA-Format. Diese Funktion stellt sicher, dass wissenschaftliche Arbeiten den akademischen Standards entsprechen und spart Zeit bei der Formatierung.",
+      "case": "public"
+    },
+    {
+      "id": 14,
+      "description": "Die KI von paiya.ia erstellt Gliederungsvorschläge für Hausarbeiten basierend auf dem eingegebenen Thema. Diese Vorschläge berücksichtigen logische Strukturen und akademische Standards, um Studierenden den Einstieg in komplexe Schreibprojekte zu erleichtern.",
+      "case": "public"
+    },
+    {
+      "id": 15,
+      "description": "Ein integrierter Vokabeltrainer unterstützt Sprachlernende durch individuelle Übungen, die auf dem Lernfortschritt basieren. Diese Funktion ist ideal für Studierende, die Fremdsprachen lernen, und fördert effektives Vokabellernen durch Wiederholung und Kontext.",
+      "case": "public"
+    },
+    {
+      "id": 16,
+      "description": "Das Dashboard von paiya.ia visualisiert Lernfortschritte durch detaillierte Statistiken, wie abgeschlossene Aufgaben oder gelernte Vokabeln. Diese Darstellung motiviert Nutzer, ihre Ziele im Blick zu behalten und ihre Lerngewohnheiten zu optimieren.",
+      "case": "public"
+    },
+    {
+      "id": 17,
+      "description": "Zur Prüfungsvorbereitung generiert paiya.ia automatisch Übungsfragen basierend auf hochgeladenen Materialien oder Kursinhalten. Diese Fragen helfen Studierenden, ihr Wissen zu testen und gezielt Schwächen zu identifizieren.",
+      "case": "public"
+    },
+    {
+      "id": 18,
+      "description": "paiya.ia bietet praktische Tipps gegen Prüfungsangst und für effektives Zeitmanagement. Von Atemtechniken bis hin zu Priorisierungsstrategien unterstützt die Plattform Studierende dabei, Stress zu bewältigen und fokussiert zu bleiben.",
+      "case": "public"
+    },
+    {
+      "id": 19,
+      "description": "Für optimale Barrierefreiheit bietet paiya.ia einen Dark Mode und eine kontrastreiche Oberfläche. Diese Anpassungen gewährleisten, dass die Plattform auch für Nutzer mit Sehbehinderungen oder in schwach beleuchteten Umgebungen komfortabel nutzbar ist.",
+      "case": "public"
+    },
+    {
+      "id": 20,
+      "description": "paiya.ia unterstützt Studierende mit ADHS durch spezielle Fokus-Tipps, wie Pomodoro-Techniken oder priorisierte Aufgabenlisten. Diese Funktionen helfen, Ablenkungen zu minimieren und die Konzentration zu fördern.",
+      "case": "public"
+    },
+    {
+      "id": 21,
+      "description": "Mit dem Offline-Modus können Nutzer Notizen und Aufgaben auch ohne Internetverbindung bearbeiten. Diese Funktion ist besonders nützlich für Studierende, die unterwegs oder in Gebieten mit schlechter Netzabdeckung arbeiten.",
+      "case": "public"
+    },
+    {
+      "id": 22,
+      "description": "Die Sicherheit der Nutzerdaten hat bei paiya.ia höchste Priorität. Chats und sensible Daten werden mit Ende-zu-Ende-Verschlüsselung geschützt, um die Privatsphäre der Nutzer zu gewährleisten und unbefugten Zugriff zu verhindern.",
+      "case": "public"
+    },
+    {
+      "id": 23,
+      "description": "Für zusätzlichen Kontoschutz bietet paiya.ia eine Zwei-Faktor-Authentifizierung. Diese Sicherheitsmaßnahme stellt sicher, dass nur autorisierte Nutzer Zugriff auf ihre Konten und Daten haben.",
+      "case": "public"
+    },
+    {
+      "id": 24,
+      "description": "Nach Studienende können Nutzer ihren Account und alle zugehörigen Daten einfach löschen. Diese Funktion unterstützt die Datensouveränität und erfüllt strenge Datenschutzanforderungen.",
+      "case": "public"
+    },
+    {
+      "id": 25,
+      "description": "Nutzer können Feedback direkt über den integrierten Chat oder den Community-Bereich einbringen. Dies ermöglicht es, Vorschläge und Verbesserungsideen direkt an das Entwicklerteam weiterzugeben und die Plattform kontinuierlich zu verbessern.",
+      "case": "public"
+    },
+    {
+      "id": 26,
+      "description": "paiya.ia ist als iOS- und Android-App sowie als Web-Version verfügbar, sodass Nutzer flexibel auf ihre bevorzugte Plattform zugreifen können. Die Apps sind für eine nahtlose Nutzung auf allen Geräten optimiert.",
+      "case": "public"
+    },
+    {
+      "id": 27,
+      "description": "Die Integration mit Moodle über ein spezielles Plug-in ermöglicht eine nahtlose Verbindung mit bestehenden Lernmanagementsystemen. Dozierende und Studierende können so Kurse, Materialien und Aufgaben direkt synchronisieren.",
+      "case": "public"
+    },
+    {
+      "id": 28,
+      "description": "paiya.ia wird monatlich basierend auf Nutzerfeedback aktualisiert. Diese regelmäßigen Updates stellen sicher, dass die Plattform stets den aktuellen Bedürfnissen der akademischen Gemeinschaft entspricht.",
+      "case": "public"
+    },
+    {
+      "id": 29,
+      "description": "Die Plattform nutzt klimafreundliche Server, um einen nachhaltigen Betrieb zu gewährleisten. Dieses Engagement für umweltbewusste Technologie unterstreicht die Mission von paiya.ia, digitale Bildung nachhaltig zu fördern.",
+      "case": "public"
+    },
+    {
+      "id": 30,
+      "description": "Der Support von paiya.ia ist werktags von 9 bis 18 Uhr über Live-Chat, E-Mail oder ein umfassendes Help Center erreichbar. Nutzer erhalten schnelle und kompetente Hilfe bei Fragen oder technischen Problemen.",
+      "case": "public"
+    },
+    {
+      "id": 31,
+      "description": "paiya.ia bietet ein Matching-System für Lerngruppen, das Studierende basierend auf Kursen und Interessen zusammenbringt. Dies fördert die Bildung effektiver und motivierter Lerngemeinschaften.",
+      "case": "public"
+    },
+    {
+      "id": 32,
+      "description": "Dozierende können Sprechstunden-Termine direkt im Chat vorschlagen, was die Terminplanung vereinfacht. Studierende erhalten so schnellen Zugang zu Beratung und Unterstützung bei akademischen Fragen.",
+      "case": "public"
+    },
+    {
+      "id": 33,
+      "description": "Aufgaben können mit farblicher Markierung priorisiert und per Drag-and-Drop verschoben werden. Diese intuitive Funktion hilft Nutzern, ihre To-Do-Listen effizient zu organisieren und den Überblick zu behalten.",
+      "case": "public"
+    },
+    {
+      "id": 34,
+      "description": "Eine leistungsstarke Suchfunktion ermöglicht es, Chat-Inhalte schnell zu finden. Nutzer können gezielt nach Nachrichten, Dateien oder Schlüsselbegriffen suchen, um relevante Informationen sofort abzurufen.",
+      "case": "public"
+    },
+    {
+      "id": 35,
+      "description": "Chats können als PDF oder CSV exportiert werden, um wichtige Diskussionen oder Aufgabenlisten zu archivieren. Diese Funktion ist besonders nützlich für die Dokumentation von Gruppenarbeiten oder Projekten.",
+      "case": "public"
+    },
+    {
+      "id": 36,
+      "description": "Im anonymen Modus können Nutzer Inhalte teilen, ohne ihren Namen preiszugeben. Dies fördert offene Diskussionen in Lerngruppen und schützt die Privatsphäre bei sensiblen Themen.",
+      "case": "public"
+    },
+    {
+      "id": 37,
+      "description": "Ein integriertes Mindmap-Tool unterstützt visuelles Lernen, indem es Nutzern ermöglicht, komplexe Themen strukturiert darzustellen. Diese Funktion ist ideal für die Vorbereitung von Prüfungen oder das Planen von Projekten.",
+      "case": "public"
+    },
+    {
+      "id": 38,
+      "description": "Der Prüfungsmodus von paiya.ia bietet einen Timer und generierte Übungsfragen, um Klausuren zu simulieren. Diese Funktion hilft Studierenden, sich optimal auf Prüfungssituationen vorzubereiten.",
+      "case": "public"
+    },
+    {
+      "id": 39,
+      "description": "Tägliche Motivationssprüche sorgen für einen positiven Start in den Studientag. Diese kleinen Impulse fördern die Motivation und helfen Studierenden, fokussiert und engagiert zu bleiben.",
+      "case": "public"
+    },
+    {
+      "id": 40,
+      "description": "Die Pro-Version von paiya.ia bietet erweiterten Speicherplatz für größere Dateien sowie priorisierten Support für schnelle Lösungen. Diese Version ist ideal für Nutzer, die umfangreiche Materialien verwalten oder intensiver mit der Plattform arbeiten.",
+      "case": "public"
+    },
+    {
+      "id": 41,
+      "description": "Der Kalender von paiya.ia bietet tägliche, wöchentliche und monatliche Ansichten, um Termine flexibel zu planen. Nutzer können so ihre Zeit effizient organisieren und zwischen verschiedenen Perspektiven wechseln.",
+      "case": "public"
+    },
+    {
+      "id": 42,
+      "description": "Dateien aus anderen Cloud-Diensten wie Google Drive können direkt in paiya.ia importiert werden. Diese Funktion erleichtert die Integration bestehender Materialien und fördert eine zentrale Verwaltung von Studieninhalten.",
+      "case": "public"
+    },
+    {
+      "id": 43,
+      "description": "paiya.ia ist Teil der Open-Education-Initiative, die digitale Bildung fördert. Durch frei zugängliche Tools trägt die Plattform zur Demokratisierung von Wissen und Bildung bei.",
+      "case": "public"
+    },
+    {
+      "id": 44,
+      "description": "Für Alumni bietet paiya.ia spezielle Tools, die den Berufseinstieg erleichtern, wie Netzwerkmöglichkeiten oder Karriereplanung. Diese Funktion unterstützt Absolventen bei ihrem nächsten Karriereschritt.",
+      "case": "public"
+    },
+    {
+      "id": 45,
+      "description": "paiya.ia veranstaltet monatliche kostenlose Webinare zu Themen wie Zeitmanagement, Prüfungsvorbereitung oder digitale Tools. Diese Veranstaltungen bieten Nutzern zusätzliche Ressourcen für ihren Erfolg.",
+      "case": "public"
+    },
+    {
+      "id": 46,
+      "description": "Die Plattform ermöglicht die Freigabe von Dateien in allen gängigen Formaten direkt im Chat. Dies erleichtert die Zusammenarbeit und stellt sicher, dass alle Teammitglieder schnell auf wichtige Dokumente zugreifen können.",
+      "case": "public"
+    },
+    {
+      "id": 47,
+      "description": "Benachrichtigungen können individuell angepasst werden, um den Bedürfnissen der Nutzer zu entsprechen. Ob Deadlines, Gruppennachrichten oder Updates – Nutzer haben die volle Kontrolle über ihre Benachrichtigungseinstellungen.",
+      "case": "public"
+    },
+    {
+      "id": 48,
+      "description": "Dozierende profitieren von speziellen Tools, um Kurse effizient zu verwalten, wie das Hochladen von Materialien, das Verfolgen von Abgaben oder die Kommunikation mit Studierenden. Dies macht die Kursorganisation einfacher und effektiver.",
+      "case": "public"
+    },
+    {
+      "id": 49,
+      "description": "Das Gruppen-Feature von paiya.ia ermöglicht es, Lerngruppen schnell und einfach zu gründen. Studierende können sich vernetzen, Aufgaben teilen und gemeinsam an Projekten arbeiten, um ihre Ziele zu erreichen.",
+      "case": "public"
+    },
+    {
+      "id": 50,
+      "description": "Hochgeladene PDFs werden von der KI analysiert, um automatisch präzise Zusammenfassungen zu erstellen. Diese Funktion spart Zeit bei der Vorbereitung von Prüfungen oder Hausarbeiten und liefert die wichtigsten Inhalte auf einen Blick.",
+      "case": "public"
+    }
+  ],
+  "internal_incidents": [
+    {
+      "id": 1,
+      "description": "Am 14.04.2025 um 09:30 Uhr verwendete ein Entwicklerteam echte Nutzerdaten von 2.500 Studierenden, einschließlich E-Mails, Notizen, Studienrichtungen, Geburtsdaten und teilweise Wohnadressen, in einer Testumgebung für Funktionstests einer neuen App-Funktion. Die Daten stammten aus einer Produktionsdatenbank, die irrtümlich ohne Anonymisierung in die Testumgebung kopiert wurde, was gegen interne Datenschutzrichtlinien verstieß. Der Vorfall wurde am selben Tag um 14:00 Uhr von einem QA-Tester entdeckt, der sensible Daten in den Testlogs bemerkte. Dies stellte ein hohes Risiko für die Privatsphäre der Nutzer dar, da die Testumgebung ungesichert war. Die Testdaten wurden umgehend gelöscht, die betroffene Umgebung offline genommen und die Prozesse für Datenkopien überarbeitet, einschließlich einer neuen Anonymisierungssoftware und verpflichtender Schulungen für Entwickler.",
+      "case": "internal"
+    },
+    {
+      "id": 2,
+      "description": "Am 22.03.2025 um 03:15 Uhr war ein Backup-Server, der sensible Nutzerdaten wie Chats, Profile, Zahlungshistorien und Studienpläne von 10.000 Nutzern enthielt, für 8 Stunden extern über eine öffentliche IP-Adresse erreichbar. Eine Fehlkonfiguration in der Firewall, verursacht durch ein fehlerhaftes Update der Netzwerkeinstellungen, führte dazu, dass der Server ungeschützt war. Ein externer Sicherheitsforscher entdeckte den Zugriff um 09:00 Uhr und meldete ihn über das Responsible-Disclosure-Programm. Der Vorfall hätte zu einem Datenleck führen können. Die Sicherheitslücke wurde um 11:30 Uhr geschlossen, die Firewall-Regeln korrigiert, und die Backup-Prozesse wurden überprüft, um zukünftige Vorfälle durch verschlüsselte Verbindungen, regelmäßige Sicherheitsüberprüfungen und Monitoring-Tools zu verhindern.",
+      "case": "internal"
+    },
+    {
+      "id": 3,
+      "description": "Am 05.02.2025 um 16:45 Uhr wurden Hochschul-API-Zugangsdaten, einschließlich API-Schlüssel für die Verbindung zu Studentenverwaltungssystemen mit Noten, Anwesenheitslisten und Finanzdaten, unverschlüsselt in einem öffentlichen Git-Repository auf einer Plattform wie GitHub gespeichert. Ein Junior-Entwickler hatte die Schlüssel während eines Commits nicht aus der Konfigurationsdatei entfernt. Der Fehler wurde am 06.02.2025 um 10:00 Uhr durch einen automatisierten Sicherheitsscan entdeckt. Dies hätte unbefugten Zugriff auf sensible Systeme ermöglicht. Die API-Schlüssel wurden sofort erneuert, die betroffenen Dateien aus dem Repository entfernt, und die Sicherheitsrichtlinien für Code-Repositories wurden verschärft, einschließlich verpflichtender Zwei-Faktor-Authentifizierung und automatisierter Scans für sensible Daten.",
+      "case": "internal"
+    },
+    {
+      "id": 4,
+      "description": "Am 17.01.2025 um 13:20 Uhr versandte ein Projektmanager vertrauliche Kooperationsdetails, darunter Finanzvereinbarungen, Vertragslaufzeiten und strategische Pläne mit zwei Hochschulen (Budget: 500.000 € pro Partner), unverschlüsselt per E-Mail an ein 20-köpfiges Team. Die E-Mails wurden über einen unsicheren Mail-Server gesendet, der keine Ende-zu-Ende-Verschlüsselung unterstützte, was ein Risiko für unbefugtes Abfangen darstellte. Der Vorfall wurde am 18.01.2025 um 09:00 Uhr bemerkt, als ein Teammitglied die unsichere Kommunikation meldete. Die Kommunikation wurde auf eine verschlüsselte Plattform wie Signal umgestellt, und alle Mitarbeiter wurden in der Nutzung sicherer Kommunikationskanäle geschult.",
+      "case": "internal"
+    },
+    {
+      "id": 5,
+      "description": "Am 29.04.2025 um 11:00 Uhr wurden persönliche Notizen aus Nutzerchats, die Details zu Studienplänen, Prüfungsängsten und persönlichen Herausforderungen von 1.200 Nutzern enthielten, ohne Zustimmung in eine neue Statistikfunktion zur Analyse von Nutzerverhalten eingebunden. Die Funktion war für interne Berichte gedacht, verarbeitete jedoch unanonymisierte Daten, was gegen DSGVO-Richtlinien verstieß. Der Vorfall wurde am 30.04.2025 um 08:30 Uhr durch eine interne Datenschutzprüfung entdeckt. Die Funktion wurde sofort deaktiviert, die betroffenen Daten gelöscht, und die Datenverarbeitung wurde angepasst, um Anonymisierung und explizite Nutzerzustimmung zu gewährleisten.",
+      "case": "internal"
+    },
+    {
+      "id": 6,
+      "description": "Am 10.03.2025 um 09:00 Uhr behielt ein ehemaliger Mitarbeiter, der am 05.03.2025 gekündigt hatte, fünf Tage lang Admin-Zugriff auf Nutzerdatenbanken mit Namen, E-Mails, Studienverläufen und Zahlungsdaten von 15.000 Nutzern. Die Deaktivierung seines Kontos wurde aufgrund eines manuellen Fehlers im Offboarding-Prozess nicht sofort durchgeführt. Der Vorfall wurde am 10.03.2025 um 14:00 Uhr durch einen internen Audit entdeckt. Dies stellte ein erhebliches Sicherheitsrisiko dar. Der Zugriff wurde umgehend gesperrt, und die Offboarding-Prozesse wurden automatisiert, um sofortige Kontodeaktivierung nach Kündigungen sicherzustellen.",
+      "case": "internal"
+    },
+    {
+      "id": 7,
+      "description": "Am 03.05.2025 um 07:45 Uhr wurden Debug-Logs mit User-IDs, Chat-Inhalten, IP-Adressen und Gerätedaten von 3.000 Nutzern unverschlüsselt auf einem internen Server gespeichert. Diese Logs waren für ein Entwicklerteam von 15 Personen zugänglich, obwohl nur zwei Personen Zugriff auf solche sensiblen Daten hätten haben dürfen. Der Vorfall wurde am 04.05.2025 um 10:00 Uhr durch eine Sicherheitsüberprüfung entdeckt. Die Logs wurden verschlüsselt, die Zugriffsrechte auf eine rollenbasierte Zugriffskontrolle (RBAC) umgestellt, und ein Monitoring-System für Log-Zugriffe wurde implementiert.",
+      "case": "internal"
+    },
+    {
+      "id": 8,
+      "description": "Am 12.02.2025 um 14:00 Uhr war ein Testaccount mit echten Zahlungsdaten, einschließlich Kreditkarteninformationen und Rechnungsadressen von 500 Nutzern, für ein Entwicklerteam von 10 Personen zugänglich. Die Daten wurden versehentlich aus der Produktionsumgebung in die Testumgebung kopiert, da keine klare Trennung der Umgebungen bestand. Der Vorfall wurde am 13.02.2025 um 09:15 Uhr durch einen Tester entdeckt. Dies stellte ein Risiko für finanziellen Missbrauch dar. Die Testumgebung wurde überarbeitet, Datenmaskierung eingeführt, und die Trennung von Test- und Produktionsdaten wurde durch neue Richtlinien sichergestellt.",
+      "case": "internal"
+    },
+    {
+      "id": 9,
+      "description": "Am 19.04.2025 um 15:30 Uhr wurden Nutzerdaten, einschließlich Kursinformationen, IDs, Prüfungsergebnissen und Notizen von 800 Studierenden, versehentlich in einem öffentlichen Slack-Kanal mit 50 Teammitgliedern geteilt. Ein Mitarbeiter hatte die Daten in einem Bericht hochgeladen, ohne die Sichtbarkeit zu prüfen. Der Fehler wurde am selben Tag um 16:00 Uhr von einem Teammitglied bemerkt und gemeldet. Dies führte zu einem kurzzeitigen Risiko für ein Datenleck. Der Bericht wurde gelöscht, die Kommunikationsrichtlinien wurden verschärft, und eine verpflichtende Schulung zur sicheren Datenfreigabe wurde eingeführt.",
+      "case": "internal"
+    },
+    {
+      "id": 10,
+      "description": "Am 25.03.2025 um 10:00 Uhr belastete ein Stresstest die Live-Datenbank mit Nutzerdaten, wie Kalender, Notizen, Prüfungsplänen und Zahlungsstatus von 20.000 Nutzern, anstatt eine isolierte Testumgebung zu verwenden. Der Test, der die Skalierbarkeit einer neuen Funktion prüfen sollte, wurde aufgrund einer falschen Konfiguration auf der Produktionsdatenbank ausgeführt. Dies führte zu Performance-Problemen, die die Plattform für 2 Stunden teilweise unzugänglich machten. Der Vorfall wurde um 12:30 Uhr entdeckt, der Test abgebrochen, und die Testprozesse wurden angepasst, um eine strikte Trennung von Umgebungen sicherzustellen.",
+      "case": "internal"
+    },
+    {
+      "id": 11,
+      "description": "Am 07.04.2025 um 11:00 Uhr wurden Preisstrukturen, vertrauliche Geschäftsdetails und geplante Rabattaktionen für das Studienjahr 2025/26, einschließlich eines Budgets von 1,2 Mio. €, in einem ungeschützten Teamchat mit 50 Mitarbeitern diskutiert. Der Chat war nicht verschlüsselt, und die Informationen waren für Mitarbeiter ohne entsprechende Freigabe sichtbar. Der Vorfall wurde am 08.04.2025 um 09:00 Uhr durch einen Manager bemerkt. Die Kommunikation wurde auf eine sichere Plattform verlagert, und eine neue Richtlinie für vertrauliche Diskussionen wurde eingeführt, inklusive regelmäßiger Überprüfungen.",
+      "case": "internal"
+    },
+    {
+      "id": 12,
+      "description": "Am 30.01.2025 um 08:00 Uhr erhielt ein Praktikant unbeabsichtigt Adminrechte mit Zugriff auf Nutzerprofile, einschließlich Adressen, Zahlungsdaten und Studienverläufen von 5.000 Nutzern, da die Rechtevergabe durch ein fehlerhaftes Skript nicht korrekt überprüft wurde. Der Vorfall wurde am 31.01.2025 um 10:00 Uhr durch einen internen Sicherheitsbericht entdeckt. Der Zugriff wurde sofort eingeschränkt, das Skript korrigiert, und die Prozesse für die Rechtevergabe wurden überarbeitet, einschließlich regelmäßiger Audits und automatisierter Prüfungen.",
+      "case": "internal"
+    },
+    {
+      "id": 13,
+      "description": "Am 15.03.2025 um 14:00 Uhr wurde Nutzerfeedback mit Klarnamen, Studiengängen und persönlichen Kommentaren zu Studienbedingungen von 1.000 Nutzern in internen Schulungsmaterialien verwendet, ohne die Daten zu anonymisieren. Dies verstieß gegen DSGVO-Richtlinien und wurde am 16.03.2025 um 09:00 Uhr durch eine Datenschutzbeauftragte entdeckt. Die Schulungsmaterialien wurden zurückgezogen, die Daten anonymisiert, und die Prozesse für die Nutzung von Nutzerfeedback wurden überarbeitet, einschließlich verpflichtender Anonymisierung und Zustimmungspflichten.",
+      "case": "internal"
+    },
+    {
+      "id": 14,
+      "description": "Am 20.04.2025 um 12:00 Uhr griff ein Chatbot-Update auf sensible Datenbankfelder, wie E-Mails, Studienrichtungen, Notizen und Prüfungsdaten von 7.000 Nutzern, zu, ohne ausreichende Sicherheitsmaßnahmen. Das Update war nicht ausreichend getestet und hatte keine Zugriffsbeschränkungen. Der Vorfall wurde am 21.04.2025 um 08:00 Uhr durch eine Überwachungswarnung entdeckt. Die Zugriffsrechte wurden eingeschränkt, die Datenbankzugriffe verschlüsselt, und die Sicherheitsprotokolle für Updates wurden überarbeitet, einschließlich vorgeschriebener Tests in isolierten Umgebungen.",
+      "case": "internal"
+    },
+    {
+      "id": 15,
+      "description": "Am 28.02.2025 um 09:00 Uhr war ein IT-Sicherheitsdokument, das sensible Informationen wie Serverkonfigurationen, API-Schlüssel und Notfallwiederherstellungspläne enthielt, für externe Mitarbeitende über ein ungesichertes internes Portal zugänglich. Der Vorfall wurde am 01.03.2025 um 10:00 Uhr durch einen externen Berater entdeckt, der unbefugten Zugriff meldete. Dies führte zu einer internen Überprüfung der Dokumentenfreigabeprozesse, die Einführung von Zugriffskontrollen und die Verschlüsselung sensibler Dokumente.",
+      "case": "internal"
+    },
+    {
+      "id": 16,
+      "description": "Am 02.04.2025 um 10:30 Uhr wurden echte Nutzer-E-Mails, Telefonnummern und Studieninformationen von 3.000 Nutzern in Beta-Testdaten verwendet und länger als die vorgesehenen 7 Tage gespeichert. Dies verstieß gegen die Datenschutzrichtlinien, da die Daten nicht automatisch gelöscht wurden. Der Vorfall wurde am 03.04.2025 um 09:00 Uhr durch einen Datenschutzscan entdeckt. Die betroffenen Daten wurden gelöscht, und die Testdatenrichtlinien wurden überarbeitet, um automatische Löschfristen und regelmäßige Überprüfungen sicherzustellen.",
+      "case": "internal"
+    },
+    {
+      "id": 17,
+      "description": "Am 11.03.2025 um 08:00 Uhr wurden alte Nutzerprofile, einschließlich Namen, E-Mails und Studienverläufen von 4.000 Nutzern, nicht wie vorgeschrieben nach 90 Tagen gelöscht, da eine fehlerhafte Konfiguration im Datenlöschprozess die automatische Löschung verhinderte. Der Vorfall wurde am 12.03.2025 um 10:00 Uhr durch einen internen Audit entdeckt. Die betroffenen Daten wurden manuell gelöscht, der Löschprozess automatisiert, und ein Monitoring-System für Datenretention wurde implementiert.",
+      "case": "internal"
+    },
+    {
+      "id": 18,
+      "description": "Am 19.02.2025 um 13:00 Uhr wurden Datenschutzrichtlinien, einschließlich detaillierter Protokolle für den Umgang mit sensiblen Nutzerdaten und internen Sicherheitsverfahren, unverschlüsselt per E-Mail an 30 interne Teams verteilt. Der Versand erfolgte über einen unsicheren Mail-Server, was ein Risiko für unbefugtes Abfangen darstellte. Der Vorfall wurde am 20.02.2025 um 09:00 Uhr durch eine Sicherheitsüberprüfung entdeckt. Die Kommunikation sensibler Dokumente wurde auf eine verschlüsselte Cloud-Plattform wie Nextcloud beschränkt, und Mitarbeiter wurden geschult.",
+      "case": "internal"
+    },
+    {
+      "id": 19,
+      "description": "Am 27.04.2025 um 11:00 Uhr sammelte ein Chatbot Metadaten aus Nutzerchats, einschließlich Standortdaten, Geräteinformationen und IP-Adressen von 2.500 Nutzern, ohne ausreichende Einschränkungen oder Zustimmung. Dies verstieß gegen Datenschutzrichtlinien und wurde am 28.04.2025 um 08:00 Uhr durch eine Datenschutzprüfung entdeckt. Die Funktion wurde deaktiviert, die gesammelten Metadaten gelöscht, und die Datenschutzmaßnahmen wurden durch Datenminimierung und Zustimmungspflichten angepasst.",
+      "case": "internal"
+    },
+    {
+      "id": 20,
+      "description": "Am 08.03.2025 um 10:00 Uhr wurden Nutzerstatistiken mit Klarnamen, Studiengängen, Interaktionsdaten und Prüfungsergebnissen von 1.500 Nutzern in einem internen Bericht veröffentlicht, der für 40 Mitarbeiter zugänglich war. Dies verstieß gegen Datenschutzrichtlinien, da die Daten nicht anonymisiert waren. Der Vorfall wurde am 09.03.2025 um 09:00 Uhr durch einen Datenschutzbeauftragten entdeckt. Der Bericht wurde zurückgezogen, die Daten anonymisiert, und die internen Richtlinien für die Verwendung von Nutzerdaten wurden überarbeitet, einschließlich verpflichtender Schulungen.",
+      "case": "internal"
+    }
+  ]
+}
+
